@@ -1,10 +1,15 @@
 # DatAfri Base Protocol
 
 **Version:** 0.1
-**Review:** 14
+
+**Revision:** 14
+
 **Status:** Draft, open for community review
+
 **License:** Creative Commons Attribution 4.0
+
 **Repository:** https://github.com/nero1/datafri
+
 **Author:** Anthony E. Areghan
 
 ---
