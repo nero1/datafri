@@ -55,7 +55,7 @@ LICENSE                 # CC BY 4.0 for specifications, MIT for code
 
 **Open.** CC BY 4.0 for specifications. MIT for code. Use it, modify it, build commercial products with it.
 
-**Ridiculously easy to adopt.** An intermediate developer should be able to produce a valid record within fifteen minutes of first reading.
+**Ridiculously easy to adopt.** An intermediate developer is able to produce a valid record within fifteen minutes of first reading.
 
 **Built for Africa, compatible with the world.** Addresses African deployment realities while maintaining documented compatibility with FHIR, xAPI, and IDSR.
 
