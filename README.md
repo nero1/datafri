@@ -45,7 +45,6 @@ LICENSE                 # CC BY 4.0 for specifications, MIT for code
 | Application | Description | URL |
 |---|---|---|
 | Asibi | Offline-first community health triage PWA | https://asibi.vercel.app |
-| BorderHealth | Point-of-entry health screening | https://borderhealth.vercel.app |
 | EpiRadar | Outbreak intelligence dashboard | https://epiradar.vercel.app |
 | EpiSitRep AI | AI-assisted situation report generator | https://episitrepai.vercel.app |
 
