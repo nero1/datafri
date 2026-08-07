@@ -35,7 +35,6 @@ README.md               # This file
 BASE-PROTOCOL.md        # DatAfri Base specification v0.1
 DOMAIN-HEALTH.md        # DatAfri Health domain specification v0.1
 LICENSE                 # CC BY 4.0 for specifications, MIT for code
-
 ```
 
 ---
