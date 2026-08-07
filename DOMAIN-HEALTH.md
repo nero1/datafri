@@ -35,7 +35,6 @@ This protocol does not define payloads for clinical electronic medical records i
 | Application | Description | URL |
 |---|---|---|
 | Asibi | Offline-first community health worker triage PWA | asibi.vercel.app |
-| BorderHealth | Point-of-entry health screening | borderhealth.vercel.app |
 | EpiRadar | Outbreak intelligence dashboard | epiradar.vercel.app |
 | EpiSitRep AI | AI-assisted situation report generator | episitrepai.vercel.app |
 
