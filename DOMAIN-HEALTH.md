@@ -1,10 +1,15 @@
 # DatAfri Health Domain Protocol
 
 **Version:** 0.1
+
 **Revision:** 1
+
 **Status:** Draft, open for community review
+
 **License:** Creative Commons Attribution 4.0
+
 **Depends on:** DatAfri Base Protocol v0.1
+
 **Repository:** https://github.com/nero1/datafri
 
 ---
