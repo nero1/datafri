@@ -43,7 +43,7 @@ This protocol does not define payloads for clinical electronic medical records i
 | EpiRadar | Outbreak intelligence dashboard | epiradar.vercel.app |
 | EpiSitRep AI | AI-assisted situation report generator | episitrepai.vercel.app |
 
-All four are in advanced development with core architectures operational. They form a complete pipeline from point-of-care capture through border screening, aggregated outbreak intelligence, and automated international-format reporting.
+All three are in advanced development with core architectures operational.
 
 ---
 
