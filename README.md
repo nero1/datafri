@@ -21,7 +21,9 @@ The first published domain is **DatAfri Health**. **DatAfri Learn** and **DatAfr
 ## Why this exists
 
 Africa has no shortage of EdTech, health tech, and surveillance tools. What it has lacked is a common substrate that lets these tools talk to each other without custom integration work every time. 
+
 Existing global standards like xAPI, FHIR, and Caliper were designed for environments with reliable connectivity, mature legal frameworks, and English-first metadata. 
+
 DatAfri does not replace these standards. It complements them by adding the layer that African deployment realities actually require: offline-first sync, multilingual record handling, and Malabo-aligned privacy by construction.
 
 ---
