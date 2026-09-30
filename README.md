@@ -69,7 +69,7 @@ LICENSE                 # CC BY 4.0 for specifications, MIT for code
 
 ## Authorship
 
-DatAfri Protocol is developed by **Anthony E. Areghan**, an independent developer based in Nigeria.
+DatAfri Protocol is developed by **Anthony E. Areghan**.
 GitHub: https://github.com/nero1
 
 ---
